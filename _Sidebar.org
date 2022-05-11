@@ -1,0 +1,5 @@
+#sideswitch
+
+I am a switch text a switch text is a switch divider text 
+
+When It is reversed It updates Into A Markdown Right It is 1.0 so it is a org mode
