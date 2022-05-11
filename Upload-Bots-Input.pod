@@ -1,0 +1,3 @@
+This is a pod in 1.0 it turn into a markdown in the new update 2.0 
+
+Put in a link to your bot in a repo and comment the name so i could make the repo and update this repo
